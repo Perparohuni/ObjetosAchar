@@ -1,0 +1,7 @@
+/.venv-cuda
+/videos
+/yolo11n.pt
+/yolo26n.pt
+/yolo26n_openvino_model
+/yolo26s.pt
+/yolov8n.pt
